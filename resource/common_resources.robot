@@ -23,8 +23,9 @@ Load Environment
 
 Open Application
     [Documentation]     Opens the application
-#    [Arguments]     ${url}
-    Open Browser    ${BASE_URL}      ${BROWSER}
+    [Arguments]     ${url}
+#    Open Browser    ${BASE_URL}      ${BROWSER}
+    Open Browser    ${url}      ${BROWSER}
     Maximize Browser Window
 
 Close Application
